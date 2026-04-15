@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --luxbit-bg: #111111;
+  --luxbit-cyan: #00ffff;
+  --luxbit-foreground: #f4f4f5;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--luxbit-bg);
+  color: var(--luxbit-foreground);
+  font-family: var(--font-inter), sans-serif;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+.container-luxbit {
+  margin-inline: auto;
+  width: min(100%, 72rem);
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-luxbit {
+    padding-inline: 2.5rem;
+  }
+}
+
+.glass {
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background-color: rgb(255 255 255 / 0.03);
+  backdrop-filter: blur(12px);
+}
+
+.cyan-glow {
+  box-shadow: 0 0 28px rgb(0 255 255 / 0.24);
+}
+
+.digital-grid {
+  background-image:
+    linear-gradient(rgb(0 255 255 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(0 255 255 / 0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.node-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(40px);
+  animation: pulse-orb 6s ease-in-out infinite alternate;
+}
+
+@keyframes pulse-orb {
+  from {
+    transform: translateY(-12px) scale(0.98);
+    opacity: 0.24;
+  }
+  to {
+    transform: translateY(10px) scale(1.03);
+    opacity: 0.42;
+  }
+}
+
+.terminal-caret {
+  display: inline-block;
+  margin-left: 0.125rem;
+  color: var(--luxbit-cyan);
+  animation: caret-blink 1s steps(1) infinite;
+}
+
+@keyframes caret-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
