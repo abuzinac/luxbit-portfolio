@@ -39,13 +39,13 @@ export default function Hero({ hero, terminal }: HeroProps) {
 
             <div className="mt-10 flex flex-wrap gap-4">
               <a
-                href="#contact"
+                href="#projects"
                 className="cyan-glow rounded-md border border-cyan-300/70 bg-cyan-300/10 px-6 py-3 text-sm font-medium text-cyan-200 transition-all duration-300 hover:-translate-y-0.5 hover:bg-cyan-300/20"
               >
                 {hero.ctaPrimary}
               </a>
               <a
-                href="#projects"
+                href="#contact"
                 className="rounded-md border border-white/20 px-6 py-3 text-sm font-medium text-zinc-100 transition-all duration-300 hover:-translate-y-0.5 hover:border-cyan-300/70 hover:text-cyan-200"
               >
                 {hero.ctaSecondary}

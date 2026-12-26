@@ -134,7 +134,7 @@ export default function SecurityScanTerminal({ title, lines }: Props) {
 
   if (lineCount === 0) {
     return (
-      <div className="glass cyan-glow relative w-full max-w-xl overflow-hidden rounded-2xl border-cyan-300/30 p-4 text-sm text-zinc-400">
+      <div className="glass cyan-glow relative w-full min-w-0 max-w-xl overflow-hidden rounded-2xl border-cyan-300/30 p-4 text-sm text-zinc-400">
         {title}
       </div>
     );
@@ -147,7 +147,7 @@ export default function SecurityScanTerminal({ title, lines }: Props) {
   const progressPercent = Math.min(100, Math.floor(progressRatio * 100));
 
   return (
-    <div className="glass cyan-glow relative w-full max-w-xl overflow-hidden rounded-2xl border-cyan-300/30">
+    <div className="glass cyan-glow relative w-full min-w-0 max-w-xl overflow-hidden rounded-2xl border-cyan-300/30">
       <div className="flex min-h-[3rem] items-center gap-2 border-b border-white/10 px-4 py-3">
         <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-red-400/80" />
         <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-yellow-300/80" />
@@ -167,13 +167,13 @@ export default function SecurityScanTerminal({ title, lines }: Props) {
 
       <div
         ref={viewportRef}
-        className="h-64 max-h-[50vh] overflow-y-auto overscroll-contain px-4 py-4 font-mono text-sm leading-relaxed text-zinc-200 touch-pan-y sm:max-h-none"
+        className="h-64 max-h-[50vh] overflow-x-hidden overflow-y-auto overscroll-contain px-3 py-4 font-mono text-[13px] leading-relaxed text-zinc-200 touch-pan-y sm:max-h-none sm:px-4 sm:text-sm"
         style={{ WebkitOverflowScrolling: "touch" }}
       >
         {completedLines.map((line, index) => (
           <p
             key={`${line.timestamp}-${line.text}-${index}`}
-            className="break-words whitespace-pre-wrap"
+            className="whitespace-pre-wrap [overflow-wrap:anywhere]"
           >
             <span className="mr-2 text-zinc-500">[{line.timestamp}]</span>
             <span className="mr-2 text-cyan-300">$</span>
@@ -181,7 +181,7 @@ export default function SecurityScanTerminal({ title, lines }: Props) {
           </p>
         ))}
 
-        <p className="break-words whitespace-pre-wrap">
+        <p className="whitespace-pre-wrap [overflow-wrap:anywhere]">
           <span className="mr-2 text-zinc-500">[{typingLineTime}]</span>
           <span className="mr-2 text-cyan-300">$</span>
           {typedText}

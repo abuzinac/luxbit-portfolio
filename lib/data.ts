@@ -5,7 +5,7 @@ export type Service = {
   focus: string;
   description: string;
   icon: "Globe" | "Laptop" | "ShieldCheck";
-  /** Extra copy for the placeholder detail page */
+  /** Longer copy for the service detail page */
   placeholderBody: string;
 };
 
@@ -13,66 +13,70 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
-  demo: string;
-  github: string;
+  demo?: string;
+  github?: string;
 };
 
 export const services: Service[] = [
   {
     slug: "web-development",
     title: "Web Development",
-    focus: "Performance & SEO",
+    focus: "Websites & web apps, built step by step",
     description:
-      "Modern frontends and APIs engineered for speed: Core Web Vitals, caching, and technical SEO so your product loads fast and ranks with intent.",
+      "I build websites and web applications with modern tools such as Next.js, React and TypeScript, and I am steadily adding the PHP and MySQL experience from my earlier projects.",
     icon: "Globe",
     placeholderBody:
-      "This placeholder page will showcase Luxbit’s approach to performance budgets, rendering strategies, schema and metadata, and measurable SEO outcomes. Replace with case studies and live metrics when ready.",
+      "luxBit is still being built, so I would rather show real work than promise agency-scale delivery. This portfolio, my earlier PHP projects and the private luxbook project show where I am today: practical web development, honest scope, and steady improvement with every project.",
   },
   {
     slug: "desktop-applications",
-    title: "Desktop Applications",
-    focus: "Cross-platform (Windows / Mac) with Tauri",
+    title: "Desktop & C# Development",
+    focus: "Learning C# through study and practice",
     description:
-      "Native-feeling desktop clients for Windows and macOS built with Tauri—small binaries, strong defaults, and UX that respects the OS.",
+      "Alongside web development I am learning C# and desktop development through my software engineering studies, laboratory exercises and small practice projects.",
     icon: "Laptop",
     placeholderBody:
-      "This placeholder will outline Tauri-based delivery pipelines, code signing, auto-update strategy, and how Luxbit keeps desktop surfaces secure without sacrificing performance.",
+      "Desktop development is a direction I am actively learning, not a finished specialisation. My current focus is understanding C# properly — structures, classes, functions and clean program design — through coursework and exercises I can explain and defend.",
   },
   {
     slug: "cyber-security",
-    title: "Cyber Security",
-    focus: "Security audits & penetration testing",
+    title: "Security-Minded Development",
+    focus: "Secure habits now, deeper security study next",
     description:
-      "Adversarial validation of your stack: scoped pen tests, threat modeling support, and pragmatic hardening so serious issues are found before attackers are.",
+      "I build with security in mind from the first line: careful handling of secrets, least-privilege access and sensible defaults. A structured cyber security learning plan starts after my February 2027 exams.",
     icon: "ShieldCheck",
     placeholderBody:
-      "This placeholder will summarize methodology, reporting format, remediation priorities, and how Luxbit combines audits with secure development practices.",
+      "I do not sell penetration testing or security audits as a finished service. What I can honestly offer today is security-minded development and transparency about my level. After the February 2027 exams, my plan is to study Linux, networks and web security in a structured way and document that progress here.",
   },
 ];
 
 export const projects: Project[] = [
   {
-    title: "Aegis Commerce Platform",
+    title: "luxbook",
     description:
-      "A secure B2B platform built for high-volume transactions, hardened authentication, and resilient architecture.",
-    tags: ["Next.js", "PostgreSQL", "Redis"],
-    demo: "#",
-    github: "#",
+      "A private TypeScript and Next.js project currently in development. The repository is not public yet, so there is no link — it is listed here because it is my main ongoing build.",
+    tags: ["TypeScript", "Next.js", "In development"],
   },
   {
-    title: "PulseDesk Command Center",
+    title: "luxbit-portfolio",
     description:
-      "A desktop operations hub for real-time monitoring, encrypted local storage, and clean incident workflows.",
-    tags: ["Tauri", "Rust", "TypeScript"],
-    demo: "#",
-    github: "#",
+      "This portfolio site: a bilingual Next.js and TypeScript website with a blog and contact form, deployed on Vercel and improved in the open.",
+    tags: ["Next.js", "TypeScript", "Vercel"],
+    demo: "https://luxbit-portfolio.vercel.app",
+    github: "https://github.com/abuzinac/luxbit-portfolio",
   },
   {
-    title: "Sentinel Audit Engine",
+    title: "musix_app",
     description:
-      "An automated analysis service for CI pipelines that catches risky patterns before deployment.",
-    tags: ["Python", "FastAPI", "Docker"],
-    demo: "#",
-    github: "#",
+      "A PHP music web application inspired by Deezer and Spotify — an earlier project where I practised building a full web app with user-facing pages and media content.",
+    tags: ["PHP", "Web app"],
+    github: "https://github.com/abuzinac/musix_app",
+  },
+  {
+    title: "oaza_massage",
+    description:
+      "My final project from an earlier PHP course: a website for a massage studio built with PHP, MySQL and Bootstrap.",
+    tags: ["PHP", "MySQL", "Bootstrap"],
+    github: "https://github.com/abuzinac/oaza_massage",
   },
 ];

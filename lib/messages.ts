@@ -4,9 +4,9 @@ export type Messages = typeof messagesEn;
 
 const messagesEn = {
   meta: {
-    title: "luxbit | Web, Desktop & Cyber Security",
+    title: "luxBit | Andrija Buzinac — Web Development & Security-Minded Software",
     description:
-      "Luxbit builds secure, scalable web and desktop software with a cyber security-first mindset.",
+      "Andrija Buzinac is building luxBit from Petrijevci and Osijek: web development, C# learning and security-minded software, step by step alongside work, study and family.",
   },
   nav: {
     brand: "luxbit",
@@ -24,54 +24,54 @@ const messagesEn = {
     mobileLanguageLabel: "Language",
   },
   hero: {
-    kicker: "LUXBIT",
-    headline: "Securing the Digital Frontier. Building the Future.",
-    tagline: "Web | Desktop | Cyber Security",
-    ctaPrimary: "Discuss Your Project",
-    ctaSecondary: "Explore My Work",
+    kicker: "ANDRIJA BUZINAC · PETRIJEVCI / OSIJEK",
+    headline: "Building luxBit, one honest step at a time.",
+    tagline: "Web development | C# | Security-minded software",
+    ctaPrimary: "See My Projects",
+    ctaSecondary: "Get in Touch",
   },
   terminal: {
-    title: "AUTONOMOUS SECURITY SCAN",
+    title: "BUILD LOG",
     lines: [
-      "Initializing Luxbit security engine...",
-      "Checking vulnerabilities...",
-      "Scanning dependency signatures...",
-      "SSL verified",
-      "Firewall active",
-      "Penetration surface minimized",
-      "Code audit passed",
-      "Threat model synchronized",
-      "Runtime guards enabled",
-      "System integrity: stable",
+      "whoami: Andrija Buzinac",
+      "day job: specialist technician, HŽ Infra",
+      "studying: software engineering, Virovitica",
+      "now: lab exercises and exam prep",
+      "exams: February 2027",
+      "building: luxBit, slowly and honestly",
+      "projects: web apps, PHP, TypeScript",
+      "learning: C# through coursework",
+      "next: cyber security study after exams",
+      "status: work in progress",
     ],
   },
   services: {
-    sectionTitle: "Services",
+    sectionTitle: "What I Do",
     learnMore: "Learn More",
     items: {
       "web-development": {
         title: "Web Development",
-        focus: "Performance & SEO",
+        focus: "Websites & web apps, built step by step",
         description:
-          "Modern frontends and APIs engineered for speed: Core Web Vitals, caching, and technical SEO so your product loads fast and ranks with intent.",
+          "I build websites and web applications with modern tools such as Next.js, React and TypeScript, and I am steadily adding the PHP and MySQL experience from my earlier projects.",
         placeholderBody:
-          "This placeholder page will showcase Luxbit’s approach to performance budgets, rendering strategies, schema and metadata, and measurable SEO outcomes. Replace with case studies and live metrics when ready.",
+          "luxBit is still being built, so I would rather show real work than promise agency-scale delivery. This portfolio, my earlier PHP projects and the private luxbook project show where I am today: practical web development, honest scope, and steady improvement with every project.",
       },
       "desktop-applications": {
-        title: "Desktop Applications",
-        focus: "Cross-platform (Windows / Mac) with Tauri",
+        title: "Desktop & C# Development",
+        focus: "Learning C# through study and practice",
         description:
-          "Native-feeling desktop clients for Windows and macOS built with Tauri—small binaries, strong defaults, and UX that respects the OS.",
+          "Alongside web development I am learning C# and desktop development through my software engineering studies, laboratory exercises and small practice projects.",
         placeholderBody:
-          "This placeholder will outline Tauri-based delivery pipelines, code signing, auto-update strategy, and how Luxbit keeps desktop surfaces secure without sacrificing performance.",
+          "Desktop development is a direction I am actively learning, not a finished specialisation. My current focus is understanding C# properly — structures, classes, functions and clean program design — through coursework and exercises I can explain and defend.",
       },
       "cyber-security": {
-        title: "Cyber Security",
-        focus: "Security audits & penetration testing",
+        title: "Security-Minded Development",
+        focus: "Secure habits now, deeper security study next",
         description:
-          "Adversarial validation of your stack: scoped pen tests, threat modeling support, and pragmatic hardening so serious issues are found before attackers are.",
+          "I build with security in mind from the first line: careful handling of secrets, least-privilege access and sensible defaults. A structured cyber security learning plan starts after my February 2027 exams.",
         placeholderBody:
-          "This placeholder will summarize methodology, reporting format, remediation priorities, and how Luxbit combines audits with secure development practices.",
+          "I do not sell penetration testing or security audits as a finished service. What I can honestly offer today is security-minded development and transparency about my level. After the February 2027 exams, my plan is to study Linux, networks and web security in a structured way and document that progress here.",
       },
     },
   },
@@ -79,47 +79,53 @@ const messagesEn = {
     sectionTitle: "Projects",
     liveDemo: "Live Demo",
     github: "GitHub",
+    privateRepo: "Private repository — in development",
     items: [
       {
-        title: "Aegis Commerce Platform",
+        title: "luxbook",
         description:
-          "A secure B2B platform built for high-volume transactions, hardened authentication, and resilient architecture.",
+          "A private TypeScript and Next.js project currently in development. The repository is not public yet, so there is no link — it is listed here because it is my main ongoing build.",
       },
       {
-        title: "PulseDesk Command Center",
+        title: "luxbit-portfolio",
         description:
-          "A desktop operations hub for real-time monitoring, encrypted local storage, and clean incident workflows.",
+          "This portfolio site: a bilingual Next.js and TypeScript website with a blog and contact form, deployed on Vercel and improved in the open.",
       },
       {
-        title: "Sentinel Audit Engine",
+        title: "musix_app",
         description:
-          "An automated analysis service for CI pipelines that catches risky patterns before deployment.",
+          "A PHP music web application inspired by Deezer and Spotify — an earlier project where I practised building a full web app with user-facing pages and media content.",
+      },
+      {
+        title: "oaza_massage",
+        description:
+          "My final project from an earlier PHP course: a website for a massage studio built with PHP, MySQL and Bootstrap.",
       },
     ],
   },
   security: {
-    label: "SECURITY",
-    heading: "Built with a security posture, not a checkbox",
+    label: "APPROACH",
+    heading: "Security as a habit, not a sales claim",
     intro:
-      "Whether it's a web app, desktop client, or a review of what you already run—security is part of delivery, not an afterthought.",
+      "I am not a finished security expert, and this site will not pretend otherwise. Security is a direction I am studying seriously, and a habit I apply in the code I write today.",
     practices: [
       {
-        title: "Threat-aware reviews",
-        text: "Architecture and code paths reviewed with abuse cases in mind—not only happy paths.",
+        title: "Think about misuse early",
+        text: "Even in small projects I ask how a feature could be misused, not only how it should work on a good day.",
       },
       {
         title: "Least privilege by default",
-        text: "Secrets stay out of the client, access is scoped, and sensitive flows are explicit.",
+        text: "Secrets stay out of the code and out of the client, access is scoped, and sensitive flows are explicit.",
       },
       {
-        title: "Validation you can ship",
-        text: "From dependency hygiene to auth flows—findings are prioritized so you fix what matters first.",
+        title: "Honest about my level",
+        text: "No invented clients, certificates or results. What I know, what I am learning and what comes next is written here plainly.",
       },
     ],
     quote:
-      "Every line of code I ship is considered for failure modes and misuse. Your data and your users deserve that rigor.",
-    ctaReview: "Discuss a security review",
-    ctaServices: "Cyber Security services",
+      "I would rather grow slowly and honestly — work, family, study, then luxBit — than sell expertise I have not earned yet.",
+    ctaReview: "Get in touch",
+    ctaServices: "My security learning path",
   },
   contact: {
     title: "Contact",
@@ -128,10 +134,10 @@ const messagesEn = {
     message: "Message",
     placeholderName: "Your name",
     placeholderEmail: "you@company.com",
-    placeholderMessage: "Tell me about your project…",
+    placeholderMessage: "Tell me about your project or idea…",
     submit: "Send Message",
     sending: "Sending...",
-    success: "Message sent. I'll get back to you shortly.",
+    success: "Message sent. I will reply as soon as work and study allow.",
     errors: {
       nameRequired: "Name is required.",
       emailRequired: "Email is required.",
@@ -142,74 +148,72 @@ const messagesEn = {
     },
   },
   footer: {
-    copyright: "© 2026 Luxbit",
-    ariaGithub: "GitHub",
-    ariaLinkedin: "LinkedIn",
-    ariaYoutube: "YouTube",
+    copyright: "© 2026 Andrija Buzinac · luxBit (working name)",
+    ariaGithub: "GitHub profile",
   },
   aboutPage: {
-    metaTitle: "About luxbit | Web, Desktop & Cyber Security",
+    metaTitle: "About Andrija Buzinac | luxBit",
     metaDescription:
-      "Luxbit is a next-generation technology studio: design, AI-driven development, web, desktop, and cyber security—built with trust from day one.",
-    pageTitle: "About Luxbit",
-    whoTitle: "Who we are?",
+      "Andrija Buzinac from Petrijevci and Osijek: specialist technician at HŽ Infra, part-time software engineering student, building luxBit slowly alongside work and family.",
+    pageTitle: "About me and luxBit",
+    whoTitle: "Who am I?",
     whoLead: "🛡️",
     whoParagraphs: [
-      "Luxbit is a next-generation technology studio, founded in 2026 with a clear vision: combining flawless design with uncompromising security. We’re not just developers—we’re architects of digital trust.",
-      "Our approach is rooted in AI-driven development, so we can build complex systems faster, smarter, and more securely than traditional agencies.",
+      "My name is Andrija Buzinac. I live in Petrijevci, work in Osijek as a specialist technician at HŽ Infra, and study software engineering part-time in Virovitica. luxBit is the working name of the small software practice I am building slowly, alongside my job and my family.",
+      "There is no team and no agency behind this site — it is one person learning in public. What you see here is real: my projects, my studies, and the direction I am growing in.",
     ],
-    offerTitle: "What we offer?",
+    offerTitle: "What I do",
     offerLead: "💻",
     offerIntro:
-      "We specialize in three pillars of modern business:",
+      "Three directions, at an honest level:",
     offerItems: [
       {
         label: "Web Development",
-        text: "Ultra-fast, SEO-optimized sites and apps using Next.js and React.",
+        text: "Websites and web apps with Next.js, React and TypeScript, building on earlier PHP and MySQL projects.",
       },
       {
-        label: "Desktop Applications",
-        text: "Robust Windows and Mac applications with Tauri and Electron.",
+        label: "Desktop & C#",
+        text: "Learning C# and desktop development through coursework, laboratory exercises and practice projects.",
       },
       {
-        label: "Cyber Security",
-        text: "Deep code analysis, penetration testing, and the highest security standards—from the first line of code.",
+        label: "Security-Minded Development",
+        text: "Secure habits in everyday code today; a structured cyber security study plan after the February 2027 exams.",
       },
     ],
-    audienceTitle: "Who is Luxbit for?",
+    audienceTitle: "Who is this for?",
     audienceLead: "👥",
     audienceIntro:
-      "Our ideal clients are visionaries and entrepreneurs who refuse to compromise. We work with:",
+      "At this stage luxBit is a portfolio and a learning path, open to small, well-scoped collaborations:",
     audienceItems: [
-      "Startups that need an MVP (Minimum Viable Product) ready for the market at speed.",
-      "Companies for whom data security is the absolute priority.",
-      "Individuals who want a digital presence that stands out from the competition with a premium aesthetic.",
+      "Small businesses that need a clear, honest website without agency overhead.",
+      "People who value transparency about what is finished, what is learning, and what comes next.",
+      "Anyone following the journey from technician and student toward software developer.",
     ],
-    whyTitle: "Why Luxbit?",
+    whyTitle: "How I work",
     whyLead: "🚀",
     whyIntro:
-      "We’re a new name on the market, but we bring a future-facing advantage:",
+      "Slowly, steadily and in the open:",
     whyItems: [
       {
-        label: "AI efficiency",
-        text: "With advanced AI tools like Cursor, we spend less time typing boilerplate and more time on innovation and solving your problems.",
+        label: "Real projects only",
+        text: "Every project on this site exists. Private work is marked private, learning projects are marked as learning.",
       },
       {
-        label: "Security first",
-        text: "While others add security at the end, at Luxbit it’s woven into every commit.",
+        label: "Security-minded",
+        text: "Secrets out of code, least-privilege access and sensible defaults — habits I apply now while I study security properly.",
       },
       {
-        label: "Transparency",
-        text: "We believe in a “build in public” mindset: clients know exactly how their project is progressing, with education at every step.",
+        label: "Build in public",
+        text: "The blog documents the study, the exams and the building of luxBit as it actually happens.",
       },
     ],
-    cta: "Discuss your project",
-    ctaFooterHint: "Ready for the next step? Get in touch—we respond fast.",
+    cta: "Get in touch",
+    ctaFooterHint: "Questions, ideas or a small project in mind? Write to me — I reply as work and study allow.",
   },
   servicePage: {
     backHome: "← Luxbit home",
-    kicker: "LUXBIT · SERVICE",
-    backServices: "← Back to Services",
+    kicker: "LUXBIT · WHAT I DO",
+    backServices: "← Back to What I Do",
   },
   notFound: {
     title: "Page not found",
@@ -223,31 +227,31 @@ const messagesEn = {
   blogIndex: {
     metaTitle: "Blog | luxbit",
     metaDescription:
-      "Insights on web development, desktop apps, and cyber security for builders and business owners.",
+      "Notes from building luxBit alongside a job, part-time software engineering studies and family life in Slavonia.",
     pageTitle: "Blog",
-    pageSubtitle: "Practical notes on building secure software.",
+    pageSubtitle: "Honest notes on studying, building and learning security.",
     publishedLabel: "Published",
     readArticle: "Read article",
     backToBlog: "← All articles",
     empty: "No articles yet.",
-    postFooterHint: "Need help hardening your web stack or codebase?",
+    postFooterHint: "Following the journey or have a question?",
     postFooterCta: "Contact",
   },
 } as const;
 
 const messagesHr = {
   meta: {
-    title: "luxbit | Web, desktop i cyber sigurnost",
+    title: "luxBit | Andrija Buzinac — web razvoj i softver s naglaskom na sigurnost",
     description:
-      "Luxbit gradi siguran, skalabilan web i desktop softver s naglaskom na cyber sigurnost od prvog dana.",
+      "Andrija Buzinac iz Petrijevaca i Osijeka gradi luxBit: web razvoj, učenje C#-a i softver s naglaskom na sigurnost, korak po korak uz posao, studij i obitelj.",
   },
   nav: {
     brand: "luxbit",
-    about: "O Luxbitu",
+    about: "O meni",
     blog: "Blog",
-    services: "Usluge",
+    services: "Što radim",
     projects: "Projekti",
-    security: "Sigurnost",
+    security: "Pristup",
     contact: "Kontakt",
     openMenuAria: "Otvori izbornik navigacije",
     closeMenuAria: "Zatvori izbornik navigacije",
@@ -257,54 +261,54 @@ const messagesHr = {
     mobileLanguageLabel: "Jezik",
   },
   hero: {
-    kicker: "LUXBIT",
-    headline: "Štitimo digitalnu granicu. Gradimo budućnost.",
-    tagline: "Web | Desktop | Cyber sigurnost",
-    ctaPrimary: "Razgovarajmo o projektu",
-    ctaSecondary: "Pogledaj radove",
+    kicker: "ANDRIJA BUZINAC · PETRIJEVCI / OSIJEK",
+    headline: "Gradim luxBit, korak po korak i pošteno.",
+    tagline: "Web razvoj | C# | Softver s naglaskom na sigurnost",
+    ctaPrimary: "Pogledajte projekte",
+    ctaSecondary: "Javite se",
   },
   terminal: {
-    title: "AUTONOMNI SIGURNOSNI SKEN",
+    title: "DNEVNIK GRADNJE",
     lines: [
-      "Pokretanje Luxbit sigurnosnog motora...",
-      "Provjera ranjivosti...",
-      "Skeniranje potpisa ovisnosti...",
-      "SSL potvrđen",
-      "Vatrozid aktivan",
-      "Površina napada smanjena",
-      "Revizija koda prošla",
-      "Model prijetnji sinkroniziran",
-      "Zaštita u izvođenju aktivna",
-      "Integritet sustava: stabilan",
+      "whoami: Andrija Buzinac",
+      "posao: tehničar specijalist, HŽ Infra",
+      "studij: programsko inženjerstvo, Virovitica",
+      "sada: laboratorijske vježbe i priprema ispita",
+      "ispiti: veljača 2027.",
+      "gradim: luxBit, polako i pošteno",
+      "projekti: web aplikacije, PHP, TypeScript",
+      "učim: C# kroz nastavu i vježbe",
+      "sljedeće: cyber sigurnost poslije ispita",
+      "stanje: rad u tijeku",
     ],
   },
   services: {
-    sectionTitle: "Usluge",
-    learnMore: "Saznaj više",
+    sectionTitle: "Što radim",
+    learnMore: "Saznajte više",
     items: {
       "web-development": {
         title: "Web razvoj",
-        focus: "Performanse i SEO",
+        focus: "Stranice i web aplikacije, korak po korak",
         description:
-          "Moderni frontend i APIji optimizirani za brzinu: Core Web Vitals, predmemoriranje i tehnički SEO kako bi se proizvod brzo učitavao i rangirao s namjerom.",
+          "Gradim internetske stranice i web aplikacije modernim alatima kao što su Next.js, React i TypeScript, nadograđujući iskustvo s PHP-om i MySQL-om iz ranijih projekata.",
         placeholderBody:
-          "Ova stranica će kasnije prikazati pristup budžetima performansi, strategijama renderiranja, shemama i metapodacima te mjerljive SEO rezultate. Zamijeni studijama slučaja kad budu spremni.",
+          "luxBit se još gradi, pa radije pokazujem stvaran rad nego što obećavam isporuku na razini agencije. Ovaj portfolio, moji raniji PHP projekti i privatni projekt luxbook pokazuju gdje sam danas: praktičan web razvoj, pošten opseg i stalan napredak sa svakim projektom.",
       },
       "desktop-applications": {
-        title: "Desktop aplikacije",
-        focus: "Više platformi (Windows / Mac) uz Tauri",
+        title: "Desktop i C# razvoj",
+        focus: "Učenje C#-a kroz studij i vježbu",
         description:
-          "Desktop klijenti za Windows i macOS uz Tauri—mali binarni paketi, sigurni defaulti i UX koji poštuje sustav.",
+          "Uz web razvoj učim C# i desktop razvoj kroz studij programskog inženjerstva, laboratorijske vježbe i male projekte za vježbu.",
         placeholderBody:
-          "Ovdje će biti opis Tauri pipelinea, potpisivanja koda, auto-updatea i kako Luxbit drži desktop površine sigurnima bez gubitka performansi.",
+          "Desktop razvoj smjer je koji aktivno učim, a ne završena specijalizacija. Trenutačno mi je cilj dobro razumjeti C# — strukture, klase, funkcije i čist dizajn programa — kroz nastavu i vježbe koje mogu objasniti i obraniti.",
       },
       "cyber-security": {
-        title: "Cyber sigurnost",
-        focus: "Sigurnosne revizije i penetration testiranje",
+        title: "Razvoj s naglaskom na sigurnost",
+        focus: "Sigurne navike danas, dublje učenje sigurnosti sljedeće",
         description:
-          "Neprijateljska provjera vašeg stacka: usmjereni pen testovi, podrška za threat modeling i pragmatično ojačavanje kako bi se ozbiljni problemi našli prije napadača.",
+          "Gradim imajući sigurnost na umu od prve linije: pažljivo rukovanje tajnama, pristup s najmanje privilegija i razumne zadane postavke. Strukturiran plan učenja cyber sigurnosti kreće poslije ispita u veljači 2027.",
         placeholderBody:
-          "Ovdje će biti sažetak metodologije, formata izvještaja, prioriteta otklanjanja i kako Luxbit spaja revizije sa sigurnim razvojem.",
+          "Ne prodajem penetracijsko testiranje ni sigurnosne revizije kao gotovu uslugu. Ono što danas pošteno mogu ponuditi jest razvoj s naglaskom na sigurnost i transparentnost o svojoj razini. Poslije ispita u veljači 2027. planiram strukturirano učiti Linux, mreže i sigurnost weba te taj napredak dokumentirati ovdje.",
       },
     },
   },
@@ -312,47 +316,53 @@ const messagesHr = {
     sectionTitle: "Projekti",
     liveDemo: "Demo",
     github: "GitHub",
+    privateRepo: "Privatni repozitorij — u razvoju",
     items: [
       {
-        title: "Aegis Commerce Platform",
+        title: "luxbook",
         description:
-          "Sigurna B2B platforma za velike transakcije, ojačanu autentifikaciju i otpornu arhitekturu.",
+          "Privatni projekt u TypeScriptu i Next.jsu koji je trenutačno u razvoju. Repozitorij još nije javan pa nema poveznice — naveden je ovdje jer je to moj glavni projekt u tijeku.",
       },
       {
-        title: "PulseDesk Command Center",
+        title: "luxbit-portfolio",
         description:
-          "Desktop operativni centar za praćenje u stvarnom vremenu, šifrirano lokalno spremanje i jasne incident workflowe.",
+          "Ova portfolio stranica: dvojezična stranica u Next.jsu i TypeScriptu s blogom i kontaktnim obrascem, objavljena na Vercelu i poboljšavana javno.",
       },
       {
-        title: "Sentinel Audit Engine",
+        title: "musix_app",
         description:
-          "Automatizirana analiza za CI pipeline koji hvata rizične obrasce prije produkcije.",
+          "Glazbena web aplikacija u PHP-u nadahnuta Deezerom i Spotifyjem — raniji projekt u kojem sam vježbao izradu cjelovite web aplikacije sa stranicama za korisnike i medijskim sadržajem.",
+      },
+      {
+        title: "oaza_massage",
+        description:
+          "Moj završni rad s ranijeg tečaja PHP-a: stranica za studio za masažu izrađena u PHP-u, MySQL-u i Bootstrapu.",
       },
     ],
   },
   security: {
-    label: "SIGURNOST",
-    heading: "Sigurnost kao stav, ne kao kvačica",
+    label: "PRISTUP",
+    heading: "Sigurnost kao navika, ne kao prodajna tvrdnja",
     intro:
-      "Bilo da je web aplikacija, desktop klijent ili pregled postojećeg sustava—sigurnost je dio isporuke, ne naknadni dodatak.",
+      "Nisam završen stručnjak za sigurnost i ova stranica to neće glumiti. Sigurnost je smjer koji ozbiljno učim i navika koju primjenjujem u kodu koji danas pišem.",
     practices: [
       {
-        title: "Revizije s prijetnjama na umu",
-        text: "Arhitektura i kod pregledani uz scenarije zlouporabe—ne samo sretni put.",
+        title: "Razmišljati o zlouporabi rano",
+        text: "I u malim projektima pitam se kako bi se funkcija mogla zloupotrijebiti, a ne samo kako treba raditi na dobar dan.",
       },
       {
-        title: "Najmanje privilegija po defaultu",
-        text: "Tajne ne žive u klijentu, pristup je ograničen, osjetljivi tokovi su eksplicitni.",
+        title: "Najmanje privilegija prema zadanim postavkama",
+        text: "Tajne ne žive u kodu ni u klijentu, pristup je ograničen, a osjetljivi tokovi su izričiti.",
       },
       {
-        title: "Validacija koju možete pustiti u produkciju",
-        text: "Od higijene ovisnosti do autentifikacije—nalazi su prioritizirani da prvo popravite ono što najviše boli.",
+        title: "Pošteno o vlastitoj razini",
+        text: "Bez izmišljenih klijenata, certifikata i rezultata. Što znam, što učim i što slijedi ovdje je napisano jasno.",
       },
     ],
     quote:
-      "Svaka linija koda koju isporučim razmatra kvar i zlouporabu. Vaši podaci i korisnici zaslužuju tu rigoroznost.",
-    ctaReview: "Dogovorite sigurnosnu reviziju",
-    ctaServices: "Cyber sigurnosne usluge",
+      "Radije rastem polako i pošteno — posao, obitelj, studij, pa luxBit — nego da prodajem stručnost koju još nisam zaradio.",
+    ctaReview: "Javite se",
+    ctaServices: "Moj plan učenja sigurnosti",
   },
   contact: {
     title: "Kontakt",
@@ -361,10 +371,10 @@ const messagesHr = {
     message: "Poruka",
     placeholderName: "Vaše ime",
     placeholderEmail: "vi@tvrtka.hr",
-    placeholderMessage: "Opišite projekt ili upit…",
+    placeholderMessage: "Opišite projekt ili ideju…",
     submit: "Pošalji poruku",
     sending: "Slanje...",
-    success: "Poruka je poslana. Javit ću vam se uskoro.",
+    success: "Poruka je poslana. Odgovorit ću čim posao i studij dopuste.",
     errors: {
       nameRequired: "Ime je obavezno.",
       emailRequired: "E-pošta je obavezna.",
@@ -375,74 +385,72 @@ const messagesHr = {
     },
   },
   footer: {
-    copyright: "© 2026 Luxbit",
-    ariaGithub: "GitHub",
-    ariaLinkedin: "LinkedIn",
-    ariaYoutube: "YouTube",
+    copyright: "© 2026 Andrija Buzinac · luxBit (radno ime)",
+    ariaGithub: "GitHub profil",
   },
   aboutPage: {
-    metaTitle: "O luxbitu | Web, desktop i cyber sigurnost",
+    metaTitle: "O Andriji Buzincu | luxBit",
     metaDescription:
-      "Luxbit je tehnološki studio nove generacije: dizajn, AI-driven razvoj, web, desktop i cyber sigurnost—izgrađeno na povjerenju od prvog dana.",
-    pageTitle: "O Luxbitu",
-    whoTitle: "Tko smo mi?",
+      "Andrija Buzinac iz Petrijevaca i Osijeka: tehničar specijalist u HŽ Infri, izvanredni student programskog inženjerstva, gradi luxBit polako uz posao i obitelj.",
+    pageTitle: "O meni i luxBitu",
+    whoTitle: "Tko sam ja?",
     whoLead: "🛡️",
     whoParagraphs: [
-      "Luxbit je tehnološki studio nove generacije, osnovan 2026. godine s jasnom vizijom: spajanje besprijekornog dizajna s neprobojnom sigurnošću. Mi nismo samo programeri; mi smo arhitekti digitalnog povjerenja.",
-      "Naš pristup temelji se na AI-driven razvoju, što nam omogućuje da gradimo kompleksne sustave brže, pametnije i sigurnije od tradicionalnih agencija.",
+      "Zovem se Andrija Buzinac. Živim u Petrijevcima, radim u Osijeku kao tehničar specijalist u HŽ Infri i izvanredno studiram programsko inženjerstvo u Virovitici. luxBit je radno ime male softverske prakse koju gradim polako, uz posao i obitelj.",
+      "Iza ove stranice ne stoji tim ni agencija — jedna osoba koja uči javno. Ono što ovdje vidite stvarno je: moji projekti, moj studij i smjer u kojem rastem.",
     ],
-    offerTitle: "Što nudimo?",
+    offerTitle: "Što radim",
     offerLead: "💻",
-    offerIntro: "Specijalizirani smo za tri ključna stupa modernog poslovanja:",
+    offerIntro: "Tri smjera, na poštenoj razini:",
     offerItems: [
       {
-        label: "Web Development",
-        text: "Izrada ultrabrzih, SEO optimiziranih stranica koristeći Next.js i React.",
+        label: "Web razvoj",
+        text: "Stranice i web aplikacije u Next.jsu, Reactu i TypeScriptu, nadograđujući ranije projekte u PHP-u i MySQL-u.",
       },
       {
-        label: "Desktop Applications",
-        text: "Razvoj robusnih aplikacija za Windows i Mac pomoću Tauri i Electron tehnologija.",
+        label: "Desktop i C#",
+        text: "Učenje C#-a i desktop razvoja kroz nastavu, laboratorijske vježbe i projekte za vježbu.",
       },
       {
-        label: "Cyber Security",
-        text: "Dubinska analiza koda, penetracijsko testiranje i implementacija najviših sigurnosnih standarda od prve linije koda.",
+        label: "Razvoj s naglaskom na sigurnost",
+        text: "Sigurne navike u svakodnevnom kodu danas; strukturiran plan učenja cyber sigurnosti poslije ispita u veljači 2027.",
       },
     ],
-    audienceTitle: "Kome je Luxbit namijenjen?",
+    audienceTitle: "Kome je ovo namijenjeno?",
     audienceLead: "👥",
     audienceIntro:
-      "Naš idealan klijent su vizionari i poduzetnici koji ne pristaju na kompromise. Radimo s:",
+      "U ovoj fazi luxBit je portfolio i put učenja, otvoren za male suradnje jasnog opsega:",
     audienceItems: [
-      "Startupima koji trebaju MVP (Minimum Viable Product) spreman za tržište u rekordnom roku.",
-      "Tvrtkama kojima je sigurnost podataka apsolutni prioritet.",
-      "Pojedincima koji žele digitalnu prisutnost koja odskače od konkurencije premium estetikom.",
+      "Malim poduzetnicima kojima treba jasna i poštena stranica bez agencijskih troškova.",
+      "Ljudima koji cijene transparentnost o tome što je završeno, što se uči i što slijedi.",
+      "Svima koji prate put od tehničara i studenta prema programeru.",
     ],
-    whyTitle: "Zašto baš Luxbit?",
+    whyTitle: "Kako radim",
     whyLead: "🚀",
     whyIntro:
-      "Iako smo novo ime na tržištu, donosimo prednost budućnosti:",
+      "Polako, ustrajno i javno:",
     whyItems: [
       {
-        label: "AI Efficiency",
-        text: "Zahvaljujući naprednim AI alatima poput Cursora, trošimo manje vremena na kucanje koda, a više na inovacije i rješavanje tvojih problema.",
+        label: "Samo stvarni projekti",
+        text: "Svaki projekt na ovoj stranici postoji. Privatni rad označen je kao privatan, a projekti za učenje kao učenje.",
       },
       {
-        label: "Security First",
-        text: "Dok drugi dodaju sigurnost na kraju, u Luxbitu je ona utkana u svaki „commit“.",
+        label: "S naglaskom na sigurnost",
+        text: "Tajne izvan koda, pristup s najmanje privilegija i razumne zadane postavke — navike koje primjenjujem sada, dok sigurnost učim kako treba.",
       },
       {
-        label: "Transparentnost",
-        text: "Vjerujemo u Build in Public filozofiju. Naši klijenti točno znaju kako njihov projekt napreduje, uz edukaciju koju pružamo kroz svaki korak procesa.",
+        label: "Gradnja u javnosti",
+        text: "Blog dokumentira studij, ispite i gradnju luxBita onako kako se stvarno događaju.",
       },
     ],
-    cta: "Razgovarajmo o projektu",
+    cta: "Javite se",
     ctaFooterHint:
-      "Spremni za sljedeći korak? Javite se — odgovaramo brzo.",
+      "Pitanja, ideje ili mali projekt na umu? Pišite mi — odgovaram čim posao i studij dopuste.",
   },
   servicePage: {
     backHome: "← Početna Luxbit",
-    kicker: "LUXBIT · USLUGA",
-    backServices: "← Natrag na usluge",
+    kicker: "LUXBIT · ŠTO RADIM",
+    backServices: "← Natrag na Što radim",
   },
   notFound: {
     title: "Stranica nije pronađena",
@@ -456,14 +464,14 @@ const messagesHr = {
   blogIndex: {
     metaTitle: "Blog | luxbit",
     metaDescription:
-      "Uvidi o web razvoju, desktop aplikacijama i cyber sigurnosti za poduzetnike i timove.",
+      "Bilješke o gradnji luxBita uz posao, izvanredni studij programskog inženjerstva i obiteljski život u Slavoniji.",
     pageTitle: "Blog",
-    pageSubtitle: "Praktične napomene o sigurnom razvoju softvera.",
+    pageSubtitle: "Poštene bilješke o studiranju, gradnji i učenju sigurnosti.",
     publishedLabel: "Objavljeno",
     readArticle: "Čitaj članak",
     backToBlog: "← Svi članci",
     empty: "Još nema članaka.",
-    postFooterHint: "Trebate pomoć oko sigurnosti weba ili koda?",
+    postFooterHint: "Pratite put ili imate pitanje?",
     postFooterCta: "Kontakt",
   },
 } satisfies Record<keyof typeof messagesEn, unknown>;

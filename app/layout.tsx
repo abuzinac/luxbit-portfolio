@@ -9,7 +9,7 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "luxbit",
-  description: "luxbit — web, desktop i cyber sigurnost.",
+  description: "Andrija Buzinac gradi luxBit: web razvoj, učenje C#-a i softver s naglaskom na sigurnost.",
   applicationName: "luxbit",
   robots: {
     index: true,

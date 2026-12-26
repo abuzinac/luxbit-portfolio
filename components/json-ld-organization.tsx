@@ -7,13 +7,14 @@ export default function JsonLdOrganization({ locale }: Props) {
   const base = getSiteUrl();
   const data = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "luxbit",
+    "@type": "Person",
+    name: "Andrija Buzinac",
     url: `${base}/${locale}`,
+    sameAs: ["https://github.com/abuzinac"],
     description:
       locale === "hr"
-        ? "Web, desktop i cyber sigurnost — siguran, skalabilan softver."
-        : "Web, desktop & cyber security — secure, scalable software.",
+        ? "Tehničar specijalist u HŽ Infri i izvanredni student programskog inženjerstva; gradi luxBit, web razvoj i softver s naglaskom na sigurnost."
+        : "Specialist technician at HŽ Infra and part-time software engineering student building luxBit: web development and security-minded software.",
   };
 
   return (

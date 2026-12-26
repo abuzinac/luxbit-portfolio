@@ -38,18 +38,28 @@ export default function Projects({ section, projects: items }: ProjectsProps) {
               </div>
 
               <div className="mt-5 flex flex-wrap gap-5 text-sm">
-                <a
-                  href={project.demo}
-                  className="inline-flex items-center gap-1 font-medium text-zinc-200 transition-colors hover:text-cyan-300"
-                >
-                  {section.liveDemo} <ArrowUpRight className="h-4 w-4 shrink-0" />
-                </a>
-                <a
-                  href={project.github}
-                  className="inline-flex items-center gap-1 font-medium text-zinc-200 transition-colors hover:text-cyan-300"
-                >
-                  {section.github} <ArrowUpRight className="h-4 w-4 shrink-0" />
-                </a>
+                {project.demo ? (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-zinc-200 transition-colors hover:text-cyan-300"
+                  >
+                    {section.liveDemo} <ArrowUpRight className="h-4 w-4 shrink-0" />
+                  </a>
+                ) : null}
+                {project.github ? (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-zinc-200 transition-colors hover:text-cyan-300"
+                  >
+                    {section.github} <ArrowUpRight className="h-4 w-4 shrink-0" />
+                  </a>
+                ) : (
+                  <span className="text-zinc-500">{section.privateRepo}</span>
+                )}
               </div>
             </article>
           ))}
